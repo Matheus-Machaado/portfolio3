@@ -293,7 +293,7 @@ html.intro.play .hero-copy, html.intro.play .hero-bar { animation: fadeUpTo .9s 
 .code-bar i:first-child { background: #ff5f57; } .code-bar i:nth-child(2) { background: #febc2e; } .code-bar i:nth-child(3) { background: #28c840; }
 .code-tab { margin-left: 14px; font-size: 13px; font-weight: 600; color: var(--fg); padding: 5px 12px; border-radius: 6px; background: var(--bg-3); }
 .code-body {
-  margin: 0; padding: 22px 0; overflow-x: auto; counter-reset: ln;
+  margin: 0; padding: 22px 0; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; counter-reset: ln;
   font-family: ui-monospace, "SF Mono", "Cascadia Code", Consolas, monospace; font-size: 14.5px; line-height: 1.75; tab-size: 2;
 }
 .code-body .ln { display: block; padding: 0 22px 0 0; white-space: pre; min-height: 1.75em; }
@@ -702,7 +702,7 @@ html.intro.play .hero-copy, html.intro.play .hero-bar { animation: fadeUpTo .9s 
   .hero-actions .pill.solid { flex: 1 1 100%; }
   .hero-actions .pill.ghost { flex: 1 1 auto; }
   .hero-bar { padding: 26px 0 30px; display: block; }
-  .live-list { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 8px; padding-inline: var(--gx) var(--gxr); }
+  .live-list { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; gap: 8px; padding-inline: var(--gx) var(--gxr); }
   .live-list::-webkit-scrollbar { display: none; }
   .live-list li:first-child { flex-basis: auto; align-self: center; margin-right: 2px; }
   .live-list li { flex: none; }
@@ -726,7 +726,7 @@ html.intro.play .hero-copy, html.intro.play .hero-bar { animation: fadeUpTo .9s 
 
   /* Carrosséis de arrastar */
   .rail {
-    display: flex !important; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain;
+    display: flex !important; gap: 12px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain;
     margin-inline: calc(-1 * var(--gx)) calc(-1 * var(--gxr)); padding-inline: var(--gx) var(--gxr); scroll-padding-inline: var(--gx);
   }
   .rail::-webkit-scrollbar { display: none; }
@@ -1114,7 +1114,7 @@ html.intro.play .hero-copy, html.intro.play .hero-bar { animation: fadeUpTo .9s 
   .film-h { font-size: 15vw; }
   .film-sub { font-size: 14px; }
   .film-cta { left: 18px; right: 18px; bottom: 20px; }
-  .chapters { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(-1 * var(--gx)) calc(-1 * var(--gxr)); padding-inline: var(--gx) var(--gxr); }
+  .chapters { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(-1 * var(--gx)) calc(-1 * var(--gxr)); padding-inline: var(--gx) var(--gxr); }
   .chapters::-webkit-scrollbar { display: none; }
   .chapters li { scroll-snap-align: start; }
   .film-side { display: block; }
@@ -1153,7 +1153,7 @@ html.intro.play .hero-copy, html.intro.play .hero-bar { animation: fadeUpTo .9s 
   .tabs button { flex: 1; text-align: center; padding: 10px 8px; font-size: 11px; }
   .edu-grid { grid-template-columns: 1fr; }
   .edu-grid li { padding: 18px; }
-  .chips-filter { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gx)) calc(-1 * var(--gxr)); padding-inline: var(--gx) var(--gxr); }
+  .chips-filter { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; margin-inline: calc(-1 * var(--gx)) calc(-1 * var(--gxr)); padding-inline: var(--gx) var(--gxr); }
   .chips-filter::-webkit-scrollbar { display: none; }
   .chips-filter button { flex: none; }
   .cert-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -1868,7 +1868,7 @@ html.js .work-grid > li:not(.is-in) .wk-sh { opacity: 0; }
   .memory-videos { grid-template-columns: 1fr; row-gap: 26px; margin-top: 64px; padding-top: 48px; }
   .mv-head p { font-size: 16px; }
   /* No celular: carrossel, o segundo vídeo aparece pela metade pra mostrar que tem mais */
-  .mv-list { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(72%, 300px); max-width: none; width: auto; justify-self: stretch; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(-1 * var(--gx)) calc(-1 * var(--gxr)); padding-inline: var(--gx) var(--gxr); scroll-padding-inline: var(--gx); }
+  .mv-list { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(72%, 300px); max-width: none; width: auto; justify-self: stretch; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(-1 * var(--gx)) calc(-1 * var(--gxr)); padding-inline: var(--gx) var(--gxr); scroll-padding-inline: var(--gx); }
   .mv-list::-webkit-scrollbar { display: none; }
   .mv { scroll-snap-align: start; }
 }

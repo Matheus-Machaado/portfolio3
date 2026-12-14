@@ -67,7 +67,7 @@ td.zero { color: var(--dim); font-weight: 500; }
 .meter span { flex: 1; height: 8px; background: var(--bg-3); border-radius: 4px; overflow: hidden; }
 .meter span i { display: block; height: 100%; background: var(--accent); border-radius: 4px; }
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
-.scroll { overflow-x: auto; }
+.scroll { overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; }
 details { margin-top: 18px; }
 summary { cursor: pointer; color: var(--muted); font-size: 14px; }
 details table { margin-top: 12px; }
